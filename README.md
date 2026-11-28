@@ -1,0 +1,2 @@
+# exampledomain
+An example domain
